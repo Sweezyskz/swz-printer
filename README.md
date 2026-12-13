@@ -15,6 +15,8 @@
 > [!WARNING]
 > En téléchargeant, installant ou utilisant cet addon, vous reconnaissez avoir lu et accepté l'intégralité de la [licence](LICENSE).
 
+![Écran du SWZ Printer Diamond](images/1_presentation.png)
+
 ## Présentation
 
 Quatre printer (**Bronze**, **Silver**, **Gold**, **Diamond**) avec un vrai modèle 3D et un **écran interactif posé sur le boîtier**. Le joueur regarde l'écran, appuie sur `E` et gère son printer : batterie, argent produit, température et santé s'affichent en direct, avec des jauges animées.
@@ -37,6 +39,16 @@ Quatre printer (**Bronze**, **Silver**, **Gold**, **Diamond**) avec un vrai mod�
 - Achat au F4 (DarkRP) et dans le menu Q, avec une icône par palier
 - Printer destructible, avec sac d'argent au sol
 - Chargeur dans la console au démarrage (état du chargement)
+
+### Aperçu
+
+![Les quatre paliers : Bronze, Silver, Gold et Diamond](images/2_paliers.png)
+![Écran verrouillé, piratage et alarme](images/3_securite.png)
+![Améliorations, graphique des gains et journal](images/4_gestion.png)
+![Apparences Néon, Rétro et Or](images/5_apparences.png)
+![Tablette !printers](images/6_tablette.png)
+
+*Images créées à partir des écrans de l'addon, avec des valeurs d'exemple.*
 
 ### 100 % configurable
 
