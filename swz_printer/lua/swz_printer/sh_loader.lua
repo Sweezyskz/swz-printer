@@ -1,6 +1,6 @@
 local cfg = SWZPrinter.Config
 
-SWZPrinter.Version = "1.0"
+SWZPrinter.Version = "1.3"
 SWZPrinter.Credits = {
     author = "undefined.boy",
     github = "https://github.com/Sweezyskz",
