@@ -129,7 +129,7 @@ function PAGE.upgrade(g, m)
             local level = ent["Get" .. id .. "Lv"](ent)
             local factor = cfg.Upgrades.Prices[level + 1]
             row(L["Up_" .. id], string.format(L["UpInfo_" .. id], math.Round(step * 100 * level)), level,
-                factor and math.ceil(ent:Cfg().price * factor), function() Op(ent, 10, function() net.WriteUInt(i, 3) end) end)
+                factor and math.Round(ent:Cfg().price * factor), function() Op(ent, 10, function() net.WriteUInt(i, 3) end) end)
         end
     end
     if cfg.Overheat.Enabled then

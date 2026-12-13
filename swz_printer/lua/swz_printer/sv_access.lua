@@ -242,7 +242,7 @@ OP[10] = function(ply, ent)
     local name = id .. "Lv"
     local level = ent["Get" .. name](ent)
     local factor = cfg.Upgrades.Prices[level + 1]
-    if factor then buyUpgrade(ply, ent, name, level + 1, math.ceil(ent:Cfg().price * factor), string.format(L.UpgradeDone, L["Up_" .. id], level + 1)) end
+    if factor then buyUpgrade(ply, ent, name, level + 1, math.Round(ent:Cfg().price * factor), string.format(L.UpgradeDone, L["Up_" .. id], level + 1)) end
 end
 
 OP[11] = function(ply, ent)
