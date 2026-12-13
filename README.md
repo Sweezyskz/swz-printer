@@ -31,7 +31,7 @@ Quatre printer (**Bronze**, **Silver**, **Gold**, **Diamond**) avec un vrai mod�
 - **Copropriétaires** avec partage de l'argent
 - **Améliorations** à acheter sur l'écran : vitesse, stock, batterie, blindage, refroidisseur, alarme, module à distance
 - **Surchauffe** en mode TURBO (panne ou incendie) et réparation
-- **Tablette** `!printers` : surveiller et recharger ses printers à distance
+- **Tablette** `!printers` : surveiller et recharger à distance les printers équipés du module
 - Apparences, historique, graphique des gains et écran de veille
 - Français et anglais
 - Achat au F4 (DarkRP) et dans le menu Q, avec une icône par palier
@@ -65,6 +65,17 @@ Sans ce contenu, les printers s'affichent avec un boîtier de remplacement, sans
 
 **Prérequis :** DarkRP.
 
+## Mise à jour
+
+1. Note tes réglages, puis supprime l'ancien dossier `swz_printer` et mets le nouveau.
+2. Remets tes réglages dans `sh_config.lua` et redémarre le serveur.
+
+**Pour ne plus perdre tes réglages :** crée `lua/swz_printer_custom.lua` dans un **autre** addon et mets-y seulement ce que tu changes :
+```lua
+SWZPrinter.Config.Language = "fr"
+SWZPrinter.Config.Health = 200
+```
+
 ---
 
 ## English
@@ -74,6 +85,7 @@ Sans ce contenu, les printers s'affichent avec un boîtier de remplacement, sans
 - **Configuration:** one file, `swz_printer/lua/swz_printer/sh_config.lua` (prices, output, permissions, colors...). Adding a printer means adding one line; a guide is in the file's comments. Set `Language` to `"fr"` or `"en"`; texts are in `swz_printer/lua/swz_printer/languages/`.
 - **Required content:** the model and textures are in the Workshop item above. Players download it automatically; also add it to your server's Workshop collection so the server has the model.
 - **Install:** copy the `swz_printer` folder into `garrysmod/addons/`, install the Workshop content, restart the server.
+- **Update:** replace the `swz_printer` folder. To keep your settings, put only what you change in `lua/swz_printer_custom.lua` inside **another** addon, e.g. `SWZPrinter.Config.Language = "en"`.
 - **Requires:** DarkRP.
 
 ## Crédits
